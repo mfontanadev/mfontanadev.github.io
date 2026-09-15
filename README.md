@@ -1,4 +1,5 @@
 # mfontanadev.github.io
+
 Site of mfontanadev. Here you can find a guide to all repos and videos.
 
 ## obfuscate main.js and so on
@@ -10,5 +11,4 @@ Site of mfontanadev. Here you can find a guide to all repos and videos.
 
 * npx http-server -p 8080
 
-* uncomment: const SERVER_URL = "http://localhost:8080/mfontanadev.github.io/";   
-
+* uncomment: const SERVER_URL = "http://localhost:8080/mfontanadev.github.io/";

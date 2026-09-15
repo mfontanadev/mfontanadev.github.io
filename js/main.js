@@ -32,8 +32,8 @@ function processUrlsParams() {
 }
 
 function setSiteTitle() {
-	// Version 2.3.1: default localization to Argentina. 
-	document.title = "mfontanadev home v2.3.1"
+	// Version 2.3.2: adding youtube icon to about page. 
+	document.title = "mfontanadev home v2.3.2"
 }
 
 function loadLocalizatoinDataForCards(_cards) {

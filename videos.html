@@ -16,10 +16,12 @@
 	<script>
 		function applyPageLocalization() {
 			if (getLocalization().langCode === lz_def.USA.languageCode) {
-				setText("idSectionTitle", "Under construction");
+				setText("idSectionTitle", "Videos");
+				setText("idSectionInfo1", "This section contains a link to youtube videos <a class= 'navbar-brand' href = 'https://www.youtube.com/@mfontanadev' target = '_blank' rel = 'noopener noreferrer' ><img src='img/yt_icon_red_digital.png' width='30' height='30' alt=''>.");
 			}
 			else if (getLocalization().langCode === lz_def.ARG.languageCode) {
-				setText("idSectionTitle", "En construcción");
+				setText("idSectionTitle", "Videos");
+				setText("idSectionInfo1", "Esta sección contiene el link a los videos de youtube <a class= 'navbar-brand' href = 'https://www.youtube.com/@mfontanadev' target = '_blank' rel = 'noopener noreferrer' ><img src='img/yt_icon_red_digital.png' width='30' height='30' alt=''>.");
 			}
 		}
 	</script>
@@ -70,8 +72,16 @@
 		<div class="row">
 			<div class="col">
 				<h2 id="idSectionTitle" class="main-title">
-					Under construction
+					Videos
 				</h2>
+				<div class="rich-text z-container text-justify">
+					<p id="idSectionInfo1" class="card-text">This section contains a link to youtube videos
+						<a class="navbar-brand" href="https://www.youtube.com/@mfontanadev" target="_blank"
+							rel="noopener noreferrer">
+							<img src="img/yt_icon_red_digital.png" width="30" height="30" alt="">.
+						</a>
+					</p>
+				</div>
 			</div>
 		</div>
 	</div>
